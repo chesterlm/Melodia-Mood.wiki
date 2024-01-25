@@ -123,6 +123,6 @@ Garantiza la privacidad y seguridad de los datos de los usuarios, especialmente 
 [Prototipo](https://www.figma.com/file/FvM2p98YDkRDEYf1ibAxXa/MelodiaMood?type=design&node-id=0-1&mode=design&t=bXkOWL746ssAvGUk-0 "Prototipo")
 
 
-######ENLACE DE PLAICATIVO.
+######ENLACE DE APLICATIVO.
 
 [MELODIAMOOD](https://mood-ef190.web.app/)
