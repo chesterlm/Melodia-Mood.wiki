@@ -118,6 +118,7 @@ Privacidad y Seguridad de Datos:
 Garantiza la privacidad y seguridad de los datos de los usuarios, especialmente si estás recopilando información sensible como el estado de ánimo y las preferencias personales.
 </p>
 ######ENLACE DE PLAICATIVO.
+
 [MELODIAMOOD](https://mood-ef190.web.app/)
 
 ######  PROTOTIPO DE ALTA FIDELIDAD.
